@@ -1,0 +1,9 @@
+.site-footer {
+  background-color:#334365;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #f2eded;
+  border-top: 1px solid #ddd;
+  font-family: 'Poppins', sans-serif;
+}

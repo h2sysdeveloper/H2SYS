@@ -1,0 +1,119 @@
+
+.services {
+  position: relative;
+  background-image: url('../Assets/image6.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 40px 20px;
+  text-align: center;
+  z-index: 1;
+  padding-top:150px;
+}
+
+.services::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(222, 205, 167, 0.375); 
+  z-index: -1;
+}
+
+.services h2 {
+  color: rgb(227, 236, 238);
+  margin-bottom: 30px;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-page {
+  background-color: rgb(205, 209, 211);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  flex: 1 1 250px;
+}
+
+.service-page h3 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.service-page p {
+  color: #444;
+}
+
+.services-image-wrapper {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.services-image {
+  width: 60%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.clients-section {
+  background-color: #f8f9faf3;
+  text-align: center;
+  padding: 70px 40px;
+}
+
+.clients-section h2 {
+  color: #333;
+  margin-bottom: 40px;
+  font-size: 28px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo-marquee {
+  overflow: hidden;
+  position: relative;
+  background-color: #f8f9faf3;
+  padding: 40px 0;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: scrollLeft 25s linear infinite;
+  gap: 60px;
+}
+
+.logo-track img {
+  height: 100px;
+  max-width: 180px;
+  object-fit: contain;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.logo-track img:hover {
+  transform: scale(1.05);
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
